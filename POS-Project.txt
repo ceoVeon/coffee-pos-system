@@ -1,0 +1,41 @@
+POS-Project ร้านกาแฟ
+- Front End: React + vite
+- Back End:   GO
+- Database: PostgreSQL
+---------------------------------------------------------------
+Development Tools
+- Node.js & npm/yarn - สำหรับ React frontend
+- Go (เวอร์ชัน 1.20+) - สำหรับ backend
+- PostgreSQL - database
+- Git - version control
+
+Code Editor
+ VS Code แนะนำพร้อม extensions:
+ - Go extension
+ - ES7+ React/Redux snippets
+ - Prettier
+ - ESLint
+
+Frontend Dependencies (React)
+ - Vite - build tool
+ - React Router - routing
+ - Axios/Fetch - API calls
+ - TailwindCSS/MUI - UI framework
+ - React Query/SWR - data fetching (optional แต่แนะนำ)
+ - Zustand/Redux - state management
+
+Backend Dependencies (Go)
+ - Gin/Echo/Fiber - web framework
+ - GORM - ORM สำหรับ PostgreSQL
+ - godotenv - environment variables
+ - JWT-go - authentication
+ - cors middleware
+
+Database Tools
+ - pgAdmin หรือ DBeaver - database management
+ - golang-migrate - database migrations
+
+Testing & Development
+ - Postman/Insomnia - API testing
+ - Docker (optional) - containerization
+ - Air - Go hot reload
